@@ -2,9 +2,9 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 2rem;
-    padding: 1rem 2rem;
-    background-color: #62b6e7;
+    gap: 1rem;
+    padding: 1rem;
+    background-color: #3bbdb2;
     border-bottom: 1px solid #050505;
 }
 
@@ -19,7 +19,7 @@
 .navLinks {
     display: flex;
     align-items: center;
-    gap: 1.75rem;
+    gap: 1rem;
     list-style: none;
     margin: 0;
     padding: 0;
@@ -29,6 +29,8 @@
     color: #4b5563;
     text-decoration: none;
     font-size: 0.9rem;
+    display: block;
+    border-radius: 4px;
     transition: color 0.2s ease;
 }
 
@@ -40,7 +42,7 @@
 .actions {
     display: flex;
     align-items: center;
-    gap: 1.25rem;
+    gap: 1rem;
     white-space: nowrap;
 }
 
@@ -62,7 +64,7 @@
     background-color: #f8f8f8;
 }
 
-@media (max-width: 640px) {
+@media (max-width: 768px) {
     .navbar {
         flex-wrap: wrap;
         gap: 1rem;
@@ -71,8 +73,15 @@
 
     .navLinks {
         order: 1;
+        flex-wrap: wrap;
         justify-content: center;
         width: 100%;
         gap: 1.25rem;
     }
+}
+
+.active {
+    color: #2563eb;
+    font-weight: bold;
+    border-bottom: 2px solid #2563eb;
 }
