@@ -1,5 +1,5 @@
 import Navbar from "../components/home/Navbar";
-import Image from "next/image";
+import Hero from "../components/home/hero/hero";
 /// landing page///
 
 
@@ -11,8 +11,7 @@ export default function Home() {
       <Navbar />
 
       <main>
-        <h1>Bienvenido a nuestra tienda m,as,ma,spamsma.spásm asnasi'´qjwmm,as,as.klasbnai9oqwqnmm,asmasnamasnsnakmakakak</h1>
-        <p>Descubre nuestros productos.</p>
+        <Hero />
       </main>
 
     </>

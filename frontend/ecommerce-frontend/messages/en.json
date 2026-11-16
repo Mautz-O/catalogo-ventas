@@ -1,0 +1,21 @@
+{
+  "Navbar": {
+    "navigation": "Main navigation",
+    "home": "Home",
+    "products": "Products",
+    "about": "About",
+    "shoppingCart": "Shopping cart",
+    "cartTitle": "Cart",
+    "enableLightMode": "Enable light mode",
+    "enableDarkMode": "Enable dark mode",
+    "language": "Language",
+    "selectLanguage": "Select language",
+    "signIn": "Sign in"
+  },
+  "HomePage": {
+    "title": "Welcome to our store",
+    "subtitle": "Discover our products.",
+    "exploreProducts": "Browse products",
+    "heroImageAlt": "A selection of technology, clothing, and accessories"
+  }
+}

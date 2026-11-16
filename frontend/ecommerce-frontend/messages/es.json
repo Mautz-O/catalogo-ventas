@@ -1,0 +1,21 @@
+{
+  "Navbar": {
+    "navigation": "Navegación principal",
+    "home": "Inicio",
+    "products": "Productos",
+    "about": "Acerca de",
+    "shoppingCart": "Carrito de compras",
+    "cartTitle": "Carrito",
+    "enableLightMode": "Activar modo claro",
+    "enableDarkMode": "Activar modo oscuro",
+    "language": "Idioma",
+    "selectLanguage": "Seleccionar idioma",
+    "signIn": "Ingresar"
+  },
+  "HomePage": {
+    "title": "Bienvenido a nuestra tienda",
+    "subtitle": "Descubre nuestros productos.",
+    "exploreProducts": "Explorar productos",
+    "heroImageAlt": "Selección de productos de tecnología, ropa y accesorios"
+  }
+}

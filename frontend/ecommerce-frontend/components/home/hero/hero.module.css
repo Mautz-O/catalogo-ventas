@@ -1,0 +1,112 @@
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: clamp(2rem, 5vw, 5rem);
+    width: min(100% - 3rem, 1240px);
+    min-height: 580px;
+    margin: 0 auto;
+    padding: clamp(3rem, 8vw, 6.5rem) 0;
+}
+
+.heroContent {
+    flex: 0 1 43%;
+    max-width: 510px;
+}
+
+.heroTitle {
+    max-width: 11ch;
+    color: var(--foreground);
+    font-size: clamp(2.75rem, 5.5vw, 5rem);
+    font-weight: 700;
+    letter-spacing: -0.055em;
+    line-height: 1.02;
+}
+
+.heroDescription {
+    max-width: 43ch;
+    margin-top: 1.5rem;
+    color: var(--text-muted);
+    font-size: clamp(1rem, 1.5vw, 1.125rem);
+    line-height: 1.7;
+}
+
+.heroButton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    min-height: 3.25rem;
+    margin-top: 2rem;
+    padding: 0.875rem 1.5rem;
+    border: 1px solid var(--button-background);
+    border-radius: 999px;
+    background-color: var(--button-background);
+    color: var(--button-foreground);
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color 160ms ease, color 160ms ease, transform 160ms ease;
+}
+
+.heroButton:hover {
+    transform: translateY(-2px);
+    background-color: var(--button-hover);
+}
+
+.heroButton:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 4px;
+}
+
+.heroButton span {
+    font-size: 1.2em;
+    line-height: 1;
+}
+
+.heroImage {
+    flex: 1 1 57%;
+    min-width: 0;
+    overflow: hidden;
+    border-radius: 1.5rem;
+    background-color: var(--surface-muted);
+    box-shadow: var(--image-shadow);
+}
+
+.heroImage img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+}
+
+@media (max-width: 760px) {
+    .hero {
+        width: min(100% - 2rem, 600px);
+        min-height: auto;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 2.5rem;
+        padding: 3.5rem 0 4rem;
+    }
+
+    .heroContent {
+        max-width: 560px;
+    }
+
+    .heroTitle {
+        max-width: 13ch;
+        font-size: clamp(2.75rem, 10vw, 4rem);
+    }
+
+    .heroImage {
+        border-radius: 1rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .heroButton {
+        transition: none;
+    }
+}

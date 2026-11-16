@@ -1,8 +1,18 @@
 @import "tailwindcss";
 
 :root {
+  color-scheme: light;
   --background: #ffffff;
   --foreground: #171717;
+  --surface: #ffffff;
+  --surface-muted: #f5f2ee;
+  --text-muted: #625e58;
+  --border: #e9e5df;
+  --accent: #8a5a32;
+  --button-background: #191714;
+  --button-foreground: #ffffff;
+  --button-hover: #38332d;
+  --image-shadow: 0 24px 60px rgb(25 23 20 / 12%);
 }
 
 @theme inline {
@@ -13,10 +23,35 @@
 }
 
 @media (prefers-color-scheme: dark) {
-  :root {
-    --background: #070707;
-    --foreground: #ededed;
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --background: #111110;
+    --foreground: #f2f0ec;
+    --surface: #191816;
+    --surface-muted: #25231f;
+    --text-muted: #b8b2a8;
+    --border: #37332d;
+    --accent: #d4a47b;
+    --button-background: #eee9e2;
+    --button-foreground: #1b1916;
+    --button-hover: #d7d0c6;
+    --image-shadow: 0 24px 60px rgb(0 0 0 / 30%);
   }
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --background: #111110;
+  --foreground: #f2f0ec;
+  --surface: #191816;
+  --surface-muted: #25231f;
+  --text-muted: #b8b2a8;
+  --border: #37332d;
+  --accent: #d4a47b;
+  --button-background: #eee9e2;
+  --button-foreground: #1b1916;
+  --button-hover: #d7d0c6;
+  --image-shadow: 0 24px 60px rgb(0 0 0 / 30%);
 }
 
 body {
