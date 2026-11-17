@@ -1,15 +1,14 @@
 "use client";
 
-import Link from "next/link";
 import styles from "./Navbar.module.css";
 import { useLocale, useTranslations } from "next-intl";
-import { usePathname } from "next/navigation";
+import { Link, usePathname, useRouter } from "../../i18n/navigation";
 import { useEffect, useState } from "react";
-import { setLocale } from "../../app/actions";
 
 
 export default function Navbar() {
     const pathname = usePathname();
+    const router = useRouter();
     const locale = useLocale();
     const t = useTranslations("Navbar");
     const [isDark, setIsDark] = useState(false);
@@ -97,21 +96,23 @@ export default function Navbar() {
                         </svg>
                     )}
                 </button>
-                <form action={setLocale} className={styles.languageForm}>
-                    <label className={styles.languagePicker}>
-                        <span className={styles.languageLabel}>{t("language")}</span>
-                        <select
-                            className={styles.languageSelect}
-                            name="locale"
-                            defaultValue={locale}
-                            aria-label={t("selectLanguage")}
-                            onChange={(event) => event.currentTarget.form?.requestSubmit()}
-                        >
-                            <option value="es">Español</option>
-                            <option value="en">English</option>
-                        </select>
-                    </label>
-                </form>
+                <label className={styles.languagePicker}>
+                    <span className={styles.languageLabel}>{t("language")}</span>
+                    <select
+                        className={styles.languageSelect}
+                        value={locale}
+                        aria-label={t("selectLanguage")}
+                        onChange={(event) => {
+                            const nextLocale = event.currentTarget.value;
+                            if (nextLocale === "es" || nextLocale === "en") {
+                                router.replace(pathname, { locale: nextLocale });
+                            }
+                        }}
+                    >
+                        <option value="es">Español</option>
+                        <option value="en">English</option>
+                    </select>
+                </label>
                 <Link href="/login" className={styles.login}>
                     {t("signIn")}
                 </Link>
