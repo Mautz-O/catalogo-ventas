@@ -17,5 +17,10 @@
     "subtitle": "Descubre nuestros productos.",
     "exploreProducts": "Explorar productos",
     "heroImageAlt": "Selección de productos de tecnología, ropa y accesorios"
+  },
+  "About": {
+    "title": "Acerca de nosotros",
+    "description": "Te damos la bienvenida a nuestra tienda en línea. Estamos dedicados a ofrecerte la mejor experiencia de compra, con una amplia variedad de productos de alta calidad a precios competitivos.",
+    "teamDescription": "Nuestro equipo está comprometido con tu satisfacción y trabaja para hacer tu experiencia de compra sencilla y agradable."
   }
 }

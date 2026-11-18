@@ -17,5 +17,10 @@
     "subtitle": "Discover our products.",
     "exploreProducts": "Browse products",
     "heroImageAlt": "A selection of technology, clothing, and accessories"
+  },
+  "About": {
+    "title": "About Us",
+    "description": "Welcome to our e-commerce platform! We are dedicated to providing you with the best online shopping experience. Our mission is to offer a wide range of high-quality products at competitive prices.",
+    "teamDescription": "Our team is passionate about customer satisfaction and strives to make your shopping journey seamless and enjoyable."
   }
 }

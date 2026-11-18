@@ -52,9 +52,9 @@ export default function Navbar() {
                     </Link>
                 </li>
                 <li>
-                    <Link href="/about" className={pathname === "/about" ? styles.active : ""}>
+                    <a href="/#about">
                         {t("about")}
-                    </Link>
+                    </a>
                 </li>
             </ul>
 
