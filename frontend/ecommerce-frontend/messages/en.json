@@ -22,5 +22,95 @@
     "title": "About Us",
     "description": "Welcome to our e-commerce platform! We are dedicated to providing you with the best online shopping experience. Our mission is to offer a wide range of high-quality products at competitive prices.",
     "teamDescription": "Our team is passionate about customer satisfaction and strives to make your shopping journey seamless and enjoyable."
+  },
+  "Login": {
+    "title": "Sign in",
+    "welcome": "Welcome to our online store. Please sign in to your account to continue.",
+    "email": "Email:",
+    "password": "Password:",
+    "hidePassword": "Hide password",
+    "showPassword": "Show password",
+    "submit": "Sign in",
+    "loading": "Signing in...",
+    "loginError": "Unable to sign in. Please try again.",
+    "registerPrompt": "Don't have an account?",
+    "registerLink": "Create account"
+  },
+  "Register": {
+    "title": "Create account",
+    "welcome": "Complete your details to start shopping.",
+    "username": "Username:",
+    "email": "Email:",
+    "password": "Password:",
+    "confirmPassword": "Confirm password:",
+    "hidePassword": "Hide passwords",
+    "showPassword": "Show passwords",
+    "submit": "Create account",
+    "loading": "Creating account...",
+    "missingFields": "Complete all fields.",
+    "shortPassword": "The password must contain at least 6 characters.",
+    "passwordMismatch": "Passwords do not match.",
+    "loginPrompt": "Already have an account?",
+    "loginLink": "Sign in"
+  },
+  "Cart": {
+    "eyebrow": "Your selection",
+    "title": "Shopping cart",
+    "description": "Review your products and adjust quantities before continuing.",
+    "itemsTitle": "Products",
+    "loading": "Loading cart...",
+    "empty": "Your cart is empty.",
+    "continueShopping": "Browse products",
+    "unitPrice": "{price} per item",
+    "quantity": "Quantity",
+    "decreaseQuantity": "Decrease quantity for {name}",
+    "increaseQuantity": "Increase quantity for {name}",
+    "removeProduct": "Remove {name} from cart",
+    "remove": "Remove",
+    "summaryTitle": "Summary",
+    "subtotal": "Subtotal",
+    "summaryNote": "The total is shown before tax and shipping.",
+    "loadError": "Unable to load the saved cart.",
+    "saveError": "Unable to save cart changes."
+  },
+  "Products": {
+    "eyebrow": "Catalog",
+    "title": "Products",
+    "description": "Choose an item and add it to your cart. You can change the quantity later.",
+    "addToCart": "Add to cart",
+    "added": "Added to cart",
+    "addError": "Unable to add this product to the cart.",
+    "items": {
+      "wireless-headphones": {
+        "name": "Wireless headphones",
+        "description": "Over-ear headphones with a long battery life and a clear, balanced sound.",
+        "imageAlt": "Black wireless headphones on a yellow background"
+      },
+      "linen-shirt": {
+        "name": "Linen shirt",
+        "description": "A light everyday shirt with a relaxed fit.",
+        "imageAlt": "Folded linen shirt"
+      },
+      "leather-backpack": {
+        "name": "Leather backpack",
+        "description": "A compact backpack for work and weekend use.",
+        "imageAlt": "Brown leather backpack"
+      },
+      "ceramic-mug": {
+        "name": "Ceramic mug",
+        "description": "A handmade mug for coffee or tea.",
+        "imageAlt": "White ceramic mug"
+      },
+      "desk-lamp": {
+        "name": "Desk lamp",
+        "description": "A warm desk lamp with a simple, stable base.",
+        "imageAlt": "Lit desk lamp"
+      },
+      "running-sneakers": {
+        "name": "Running sneakers",
+        "description": "Cushioned sneakers for daily training.",
+        "imageAlt": "Red running sneakers"
+      }
+    }
   }
 }

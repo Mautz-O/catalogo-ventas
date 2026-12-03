@@ -23,7 +23,11 @@ export default function Navbar() {
                 : "light";
 
         document.documentElement.dataset.theme = theme;
-        setIsDark(theme === "dark");
+        const frameId = window.requestAnimationFrame(() => {
+            setIsDark(theme === "dark");
+        });
+
+        return () => window.cancelAnimationFrame(frameId);
     }, []);
 
     function toggleTheme() {
@@ -52,9 +56,9 @@ export default function Navbar() {
                     </Link>
                 </li>
                 <li>
-                    <a href="/#about">
+                    <Link href="/#about">
                         {t("about")}
-                    </a>
+                    </Link>
                 </li>
             </ul>
 
