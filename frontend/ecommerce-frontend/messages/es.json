@@ -1,0 +1,116 @@
+{
+  "Navbar": {
+    "navigation": "Navegación principal",
+    "home": "Inicio",
+    "products": "Productos",
+    "about": "Acerca de",
+    "shoppingCart": "Carrito de compras",
+    "cartTitle": "Carrito",
+    "enableLightMode": "Activar modo claro",
+    "enableDarkMode": "Activar modo oscuro",
+    "language": "Idioma",
+    "selectLanguage": "Seleccionar idioma",
+    "signIn": "Ingresar"
+  },
+  "HomePage": {
+    "title": "Bienvenido a nuestra tienda",
+    "subtitle": "Descubre nuestros productos.",
+    "exploreProducts": "Explorar productos",
+    "heroImageAlt": "Selección de productos de tecnología, ropa y accesorios"
+  },
+  "About": {
+    "title": "Acerca de nosotros",
+    "description": "Te damos la bienvenida a nuestra tienda en línea. Estamos dedicados a ofrecerte la mejor experiencia de compra, con una amplia variedad de productos de alta calidad a precios competitivos.",
+    "teamDescription": "Nuestro equipo está comprometido con tu satisfacción y trabaja para hacer tu experiencia de compra sencilla y agradable."
+  },
+  "Login": {
+    "title": "Iniciar sesión",
+    "welcome": "Bienvenido a nuestra tienda en línea. Por favor, ingresa a tu cuenta para acceder.",
+    "email": "Correo electrónico:",
+    "password": "Contraseña:",
+    "hidePassword": "Ocultar contraseña",
+    "showPassword": "Mostrar contraseña",
+    "submit": "Iniciar sesión",
+    "loading": "Iniciando sesión...",
+    "loginError": "No se pudo iniciar sesión. Inténtalo nuevamente.",
+    "registerPrompt": "¿No tienes una cuenta?",
+    "registerLink": "Regístrate"
+  },
+  "Register": {
+    "title": "Crear cuenta",
+    "welcome": "Completa tus datos para comenzar a comprar.",
+    "username": "Nombre de usuario:",
+    "email": "Correo electrónico:",
+    "password": "Contraseña:",
+    "confirmPassword": "Confirmar contraseña:",
+    "hidePassword": "Ocultar contraseñas",
+    "showPassword": "Mostrar contraseñas",
+    "submit": "Crear cuenta",
+    "loading": "Creando cuenta...",
+    "missingFields": "Completa todos los campos.",
+    "shortPassword": "La contraseña debe tener al menos 6 caracteres.",
+    "passwordMismatch": "Las contraseñas no coinciden.",
+    "loginPrompt": "¿Ya tienes una cuenta?",
+    "loginLink": "Inicia sesión"
+  },
+  "Cart": {
+    "eyebrow": "Tu selección",
+    "title": "Carrito de compras",
+    "description": "Revisa los productos y ajusta las cantidades antes de continuar.",
+    "itemsTitle": "Productos",
+    "loading": "Cargando carrito...",
+    "empty": "Tu carrito está vacío.",
+    "continueShopping": "Ver productos",
+    "unitPrice": "{price} por unidad",
+    "quantity": "Cantidad",
+    "decreaseQuantity": "Reducir cantidad de {name}",
+    "increaseQuantity": "Aumentar cantidad de {name}",
+    "removeProduct": "Eliminar {name} del carrito",
+    "remove": "Eliminar",
+    "summaryTitle": "Resumen",
+    "subtotal": "Subtotal",
+    "summaryNote": "El total se muestra antes de impuestos y envío.",
+    "loadError": "No se pudo cargar el carrito guardado.",
+    "saveError": "No se pudieron guardar los cambios del carrito."
+  },
+  "Products": {
+    "eyebrow": "Catálogo",
+    "title": "Productos",
+    "description": "Elige un artículo y agrégalo al carrito. Después puedes cambiar la cantidad.",
+    "addToCart": "Agregar al carrito",
+    "added": "Agregado al carrito",
+    "addError": "No se pudo agregar este producto al carrito.",
+    "items": {
+      "wireless-headphones": {
+        "name": "Auriculares inalámbricos",
+        "description": "Auriculares de diadema con batería duradera y un sonido claro.",
+        "imageAlt": "Auriculares inalámbricos negros sobre fondo amarillo"
+      },
+      "linen-shirt": {
+        "name": "Camisa de lino",
+        "description": "Una camisa ligera de uso diario, con corte relajado.",
+        "imageAlt": "Camisa de lino doblada"
+      },
+      "leather-backpack": {
+        "name": "Mochila de cuero",
+        "description": "Una mochila compacta para el trabajo y el fin de semana.",
+        "imageAlt": "Mochila de cuero marrón"
+      },
+      "ceramic-mug": {
+        "name": "Taza de cerámica",
+        "description": "Una taza hecha a mano para café o té.",
+        "imageAlt": "Taza de cerámica blanca"
+      },
+      "desk-lamp": {
+        "name": "Lámpara de escritorio",
+        "description": "Una lámpara cálida con una base simple y estable.",
+        "imageAlt": "Lámpara de escritorio encendida"
+      },
+      "running-sneakers": {
+        "name": "Zapatillas para correr",
+        "description": "Zapatillas amortiguadas para el entrenamiento diario.",
+        "imageAlt": "Zapatillas rojas para correr"
+      }
+    }
+  }
+}

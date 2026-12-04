@@ -1,0 +1,185 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+  --background: #ffffff;
+  --foreground: #171717;
+  --surface: #ffffff;
+  --surface-muted: #f5f2ee;
+  --text-muted: #625e58;
+  --border: #e9e5df;
+  --accent: #8a5a32;
+  --button-background: #191714;
+  --button-foreground: #ffffff;
+  --button-hover: #38332d;
+  --image-shadow: 0 24px 60px rgb(25 23 20 / 12%);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --background: #111110;
+    --foreground: #f2f0ec;
+    --surface: #191816;
+    --surface-muted: #25231f;
+    --text-muted: #b8b2a8;
+    --border: #37332d;
+    --accent: #d4a47b;
+    --button-background: #eee9e2;
+    --button-foreground: #1b1916;
+    --button-hover: #d7d0c6;
+    --image-shadow: 0 24px 60px rgb(0 0 0 / 30%);
+  }
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --background: #111110;
+  --foreground: #f2f0ec;
+  --surface: #191816;
+  --surface-muted: #25231f;
+  --text-muted: #b8b2a8;
+  --border: #37332d;
+  --accent: #d4a47b;
+  --button-background: #eee9e2;
+  --button-foreground: #1b1916;
+  --button-hover: #d7d0c6;
+  --image-shadow: 0 24px 60px rgb(0 0 0 / 30%);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.landing {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 92% 7%, rgb(232 145 82 / 46%) 0, rgb(232 145 82 / 16%) 14rem, transparent 28rem),
+    radial-gradient(circle at 4% 72%, rgb(91 155 135 / 30%) 0, rgb(91 155 135 / 10%) 12rem, transparent 25rem),
+    radial-gradient(circle at 68% 44%, rgb(217 181 116 / 24%) 0, transparent 20rem),
+    linear-gradient(145deg, #fffaf4 0%, #f8eddf 48%, #eef3ea 100%);
+}
+
+.landing::before {
+  position: absolute;
+  z-index: -1;
+  top: 2rem;
+  right: -6rem;
+  width: 26rem;
+  height: 26rem;
+  border: 2px solid rgb(194 108 51 / 24%);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 3.5rem rgb(232 145 82 / 12%),
+    0 0 0 7rem rgb(232 145 82 / 7%);
+  content: "";
+  pointer-events: none;
+}
+
+.landing::after {
+  position: absolute;
+  z-index: -1;
+  left: 2.5%;
+  bottom: 5rem;
+  width: 11rem;
+  height: 11rem;
+  border-radius: 2.5rem;
+  background-image:
+    linear-gradient(rgb(91 155 135 / 20%) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(91 155 135 / 20%) 1px, transparent 1px);
+  background-size: 1.5rem 1.5rem;
+  transform: rotate(12deg);
+  content: "";
+  pointer-events: none;
+}
+
+.landing>section {
+  position: relative;
+  z-index: 1;
+}
+
+:root[data-theme="dark"] .landing,
+:root:not([data-theme="light"]) .landing {
+  background:
+    radial-gradient(circle at 92% 7%, rgb(205 126 75 / 38%) 0, rgb(205 126 75 / 12%) 14rem, transparent 28rem),
+    radial-gradient(circle at 4% 72%, rgb(79 139 124 / 24%) 0, rgb(79 139 124 / 8%) 12rem, transparent 25rem),
+    radial-gradient(circle at 68% 44%, rgb(166 129 83 / 16%) 0, transparent 20rem),
+    linear-gradient(145deg, var(--background) 0%, var(--surface-muted) 55%, var(--background) 100%);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .landing::before {
+    border-color: rgb(212 164 123 / 14%);
+  }
+
+  :root:not([data-theme="light"]) .landing::after {
+    background-image:
+      linear-gradient(rgb(212 164 123 / 8%) 1px, transparent 1px),
+      linear-gradient(90deg, rgb(212 164 123 / 8%) 1px, transparent 1px);
+  }
+}
+
+:root[data-theme="dark"] .landing::before {
+  border-color: rgb(212 164 123 / 14%);
+}
+
+:root[data-theme="dark"] .landing::after {
+  background-image:
+    linear-gradient(rgb(212 164 123 / 8%) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(212 164 123 / 8%) 1px, transparent 1px);
+}
+
+@media (max-width: 760px) {
+  .landing::before {
+    top: 2rem;
+    right: -12rem;
+  }
+
+  .landing::after {
+    left: -4rem;
+    bottom: 8rem;
+  }
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+img,
+video,
+canvas,
+svg {
+  max-width: 100%;
+}
+
+h1,
+p {
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+html {
+  scroll-behavior: smooth;
+
+}

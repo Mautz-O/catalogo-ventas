@@ -1,0 +1,200 @@
+/* Main navigation bar layout */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1rem;
+    background-color: var(--surface);
+    border-bottom: 1px solid var(--border);
+}
+
+/* Brand name */
+.logo a {
+    padding: 10px 16px;
+    color: var(--foreground);
+    font-size: 1.125rem;
+    font-weight: bold;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+/* Primary navigation links */
+.navLinks {
+    padding: 10px 16px;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* Link appearance and hover feedback */
+.navLinks a {
+    padding: 10px 16px;
+    color: var(--foreground);
+    text-decoration: none;
+    font-size: 0.9rem;
+    display: block;
+    border-radius: 999px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    ;
+}
+
+.navLinks a:hover,
+.actions>a:first-child:hover {
+    background-color: var(--surface-muted);
+    color: var(--accent);
+}
+
+/* Cart and sign-in actions */
+.actions {
+    padding: 10px 16px;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    border-radius: 999px;
+    white-space: nowrap;
+}
+
+.actions a {
+    text-decoration: none;
+    color: var(--foreground);
+    font-size: 0.9rem;
+}
+
+.cartLink {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 44px;
+    min-height: 44px;
+    border-radius: 999px;
+}
+
+.cartIcon {
+    width: 1.35rem;
+    height: 1.35rem;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.themeToggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border: 0;
+    border-radius: 999px;
+    background: transparent;
+    color: var(--foreground);
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.themeToggle:hover {
+    background-color: var(--surface-muted);
+    color: var(--accent);
+}
+
+.themeToggle:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 3px;
+}
+
+.themeToggle svg {
+    width: 1.25rem;
+    height: 1.25rem;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.languageForm {
+    display: flex;
+    align-items: center;
+}
+
+.languagePicker {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+.languageLabel {
+    color: var(--text-muted);
+    font-size: 0.8rem;
+}
+
+.languageSelect {
+    min-height: 44px;
+    padding: 0.5rem 0.7rem;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    background-color: var(--surface);
+    color: var(--foreground);
+    font: inherit;
+    font-size: 0.85rem;
+    cursor: pointer;
+}
+
+.languageSelect:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 3px;
+}
+
+/* Highlight the sign-in action */
+.login {
+    padding: 0.55rem 0.9rem;
+    border: 1px solid var(--button-background);
+    border-radius: 999px;
+    background-color: var(--button-background);
+    color: var(--button-foreground) !important;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.login:hover {
+    background-color: var(--button-hover);
+    color: var(--button-foreground);
+
+}
+
+/* Wrap navigation links on smaller screens */
+@media (max-width: 768px) {
+    .navbar {
+        flex-wrap: wrap;
+        gap: 1rem;
+        padding: 1rem;
+    }
+
+    .navLinks {
+
+        order: 1;
+        flex-wrap: wrap;
+        justify-content: center;
+        width: 100%;
+        gap: 1.25rem;
+    }
+
+    .languageLabel {
+        display: none;
+    }
+}
+
+/* Visual indicator for the current page */
+.active {
+    color: var(--accent);
+    font-weight: 600;
+    border: 2px solid var(--accent);
+    border-radius: 999px;
+    padding: 10px 16px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}

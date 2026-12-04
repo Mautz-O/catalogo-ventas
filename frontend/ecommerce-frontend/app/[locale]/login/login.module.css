@@ -1,0 +1,135 @@
+.loginPage {
+    width: 100%;
+    min-height: calc(100vh - 77px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 48px 20px;
+    background:
+        radial-gradient(circle at 12% 18%, rgb(182 109 61 / 10%), transparent 260px),
+        radial-gradient(circle at 88% 82%, rgb(46 68 62 / 12%), transparent 300px),
+        var(--background);
+    color: var(--foreground);
+}
+
+.loginPage h1,
+.loginPage p,
+.loginPage form {
+    width: min(100%, 420px);
+}
+
+.loginPage h1 {
+    margin-bottom: 10px;
+    color: var(--foreground);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(38px, 7vw, 52px);
+    font-weight: 400;
+    line-height: 1;
+    letter-spacing: -0.04em;
+}
+
+.loginPage>p {
+    margin-bottom: 32px;
+    color: var(--text-muted);
+    font-size: 14px;
+    line-height: 1.65;
+}
+
+.loginPage form {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 34px;
+    background: var(--surface);
+    box-shadow: 0 24px 70px rgb(36 57 52 / 10%);
+}
+
+.loginPage label {
+    margin-bottom: 8px;
+    color: var(--foreground);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.loginPage input {
+    width: 100%;
+    height: 52px;
+    box-sizing: border-box;
+    margin-bottom: 18px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    outline: none;
+    background: var(--surface);
+    color: var(--foreground);
+    padding: 0 15px;
+    font: inherit;
+    font-size: 14px;
+    transition: border-color 160ms ease, box-shadow 160ms ease;
+}
+
+.loginPage input:focus {
+    border-color: #a66d48;
+    box-shadow: 0 0 0 3px rgb(182 109 61 / 10%);
+}
+
+.loginPage button {
+    height: 52px;
+    border: 0;
+    border-radius: 6px;
+    font: inherit;
+    cursor: pointer;
+    transition: background 160ms ease, transform 160ms ease;
+}
+
+.loginPage button[type="button"] {
+    height: auto;
+    align-self: flex-end;
+    margin: -8px 0 18px;
+    background: transparent;
+    color: #9a5d38;
+    padding: 4px 0;
+    font-size: 11px;
+}
+
+.loginPage button[type="submit"] {
+    background: var(--button-background);
+    color: var(--button-foreground);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.loginPage button[type="submit"]:hover {
+    background: var(--button-hover);
+    transform: translateY(-1px);
+}
+
+@media (max-width: 520px) {
+    .loginPage {
+        justify-content: flex-start;
+        padding-top: 14vh;
+    }
+
+    .loginPage form {
+        padding: 24px 20px;
+    }
+}
+
+.loginPrompt {
+    margin-top: 20px;
+    color: #77736d;
+    text-align: center;
+    font-size: 13px;
+}
+
+.loginPrompt a {
+    color: #9a5d38;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.loginPrompt a:hover {
+    text-decoration: underline;
+}
