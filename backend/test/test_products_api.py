@@ -2,6 +2,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
+from extensions import db
 from main import create_app
 
 
@@ -12,12 +13,15 @@ class ProductsApiTests(unittest.TestCase):
         self.app = create_app(
             {
                 "TESTING": True,
-                "DATABASE_PATH": str(database_path),
+                "SQLALCHEMY_DATABASE_URI": f"sqlite:///{database_path}",
             }
         )
         self.client = self.app.test_client()
 
     def tearDown(self):
+        with self.app.app_context():
+            db.session.remove()
+            db.engine.dispose()
         self.temporary_directory.cleanup()
 
     def test_create_and_retrieve_product(self):
@@ -65,6 +69,25 @@ class ProductsApiTests(unittest.TestCase):
 
         self.assertEqual(response.status_code, 400)
         self.assertEqual(response.get_json()["error"], "Invalid product")
+
+    def test_update_and_delete_product(self):
+        product = {
+            "id": "desk-lamp",
+            "price": 25,
+            "image": "https://example.com/lamp.jpg",
+        }
+        self.client.post("/products", json=product)
+
+        updated = self.client.patch(
+            "/products/desk-lamp",
+            json={"price": 30},
+        )
+        self.assertEqual(updated.status_code, 200)
+        self.assertEqual(updated.get_json()["price"], 30)
+
+        deleted = self.client.delete("/products/desk-lamp")
+        self.assertEqual(deleted.status_code, 204)
+        self.assertEqual(self.client.get("/products/desk-lamp").status_code, 404)
 
 
 if __name__ == "__main__":
