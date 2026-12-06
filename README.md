@@ -17,6 +17,10 @@ catalogo-ventas/
 │   ├── requirements.txt        # Python dependencies
 │   └── routers/
 │       └── products_routers.py # Product API routes
+│   ├── schemas/
+│   │   └── product_schema.py   # Product request validation
+│   └── services/
+│       └── products_service.py # SQLite persistence
 └── frontend/
     └── ecommerce-frontend/
         ├── app/                # Pages and application layout
@@ -69,7 +73,13 @@ python -m pip install -r requirements.txt
 python main.py
 ```
 
-The Flask development server uses port `5000` by default. The backend currently provides a product router scaffold and is not connected to the frontend yet.
+The Flask development server uses port `5000` by default. The product API is available at:
+
+- `GET /products` — list products.
+- `GET /products/<id>` — retrieve one product.
+- `POST /products` — create a product with JSON fields `id`, `price`, and `image`.
+
+Product data is stored in `backend/instance/catalogo.db`, created automatically on startup. Set `CATALOG_DATABASE_PATH` to use a different SQLite file. The frontend still reads its catalog from local data and has not yet been connected to this API.
 
 ## Current Status
 
