@@ -1,0 +1,169 @@
+.checkoutPage {
+    width: min(1000px, calc(100% - 2rem));
+    margin: 0 auto;
+    padding: 3.5rem 0 5rem;
+}
+
+.heading {
+    margin-bottom: 2.5rem;
+}
+
+.eyebrow {
+    margin-bottom: 0.6rem;
+    color: var(--accent);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.heading h1 {
+    margin-bottom: 0.65rem;
+    font-size: clamp(2rem, 5vw, 3rem);
+}
+
+.heading > p:last-child,
+.secureNote,
+.message {
+    color: var(--text-muted);
+}
+
+.checkoutForm {
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(280px, 0.8fr);
+    align-items: start;
+    gap: 2rem;
+}
+
+.panel,
+.emptyState {
+    padding: 1.5rem;
+    border: 1px solid var(--border);
+    border-radius: 1rem;
+    background: var(--surface);
+}
+
+.panel h2 {
+    margin-bottom: 1.25rem;
+    font-size: 1.15rem;
+}
+
+.emailLabel {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+
+.panel input {
+    width: 100%;
+    padding: 0.8rem 0.9rem;
+    border: 1px solid var(--border);
+    border-radius: 0.55rem;
+    background: var(--surface);
+    color: var(--foreground);
+    font: inherit;
+}
+
+.panel input:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 2px;
+}
+
+.itemList {
+    list-style: none;
+}
+
+.item {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.8rem 0;
+    border-top: 1px solid var(--border);
+}
+
+.item:first-child {
+    border-top: 0;
+    padding-top: 0;
+}
+
+.item small {
+    display: block;
+    margin-top: 0.2rem;
+    color: var(--text-muted);
+}
+
+.subtotal {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1rem 0;
+    border-top: 1px solid var(--border);
+}
+
+.secureNote,
+.setupNote {
+    margin-bottom: 1rem;
+    font-size: 0.85rem;
+}
+
+.setupNote {
+    padding: 0.8rem;
+    border-radius: 0.55rem;
+    background: color-mix(in srgb, var(--accent) 10%, var(--surface));
+}
+
+.submitButton {
+    width: 100%;
+    padding: 0.85rem 1rem;
+    border: 0;
+    border-radius: 0.6rem;
+    background: var(--accent);
+    color: var(--surface);
+    cursor: pointer;
+    font: inherit;
+    font-weight: 700;
+}
+
+.submitButton:disabled {
+    cursor: not-allowed;
+    opacity: 0.55;
+}
+
+.submitButton:focus-visible,
+.emptyState a:focus-visible {
+    outline: 3px solid var(--foreground);
+    outline-offset: 3px;
+}
+
+.emptyState a {
+    display: inline-block;
+    margin-top: 0.8rem;
+    color: var(--accent);
+    font-weight: 600;
+    text-underline-offset: 0.2em;
+}
+
+.error {
+    margin-bottom: 1rem;
+    padding: 0.9rem 1rem;
+    border: 1px solid #c2413b;
+    border-radius: 0.6rem;
+    color: #c2413b;
+}
+
+@media (max-width: 700px) {
+    .checkoutPage {
+        padding-top: 2.5rem;
+    }
+
+    .checkoutForm {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 520px) {
+    .panel,
+    .emptyState {
+        padding: 1.15rem;
+    }
+}
